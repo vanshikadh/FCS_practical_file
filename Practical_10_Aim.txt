@@ -1,0 +1,13 @@
+Name: Vanshika Dhingra | Roll No: 2610990624 | Course: Fundamentals of Computer Science (26CSE0107) | Chitkara University
+
+PRACTICAL 10
+Aim: To understand cloud computing, its service models and deployment models.
+
+Details:
+- Advantages: cost efficiency, scalability, accessibility, data storage, flexibility.
+- Service models: IaaS (e.g. Amazon EC2, Azure VMs, Google Compute Engine), PaaS (Google App Engine, Heroku, Azure App Service), SaaS (Gmail, Google Drive, Microsoft 365, Salesforce).
+- Deployment models: Public, Private, Hybrid, Community cloud.
+- Activities: (1) SaaS using Google Drive, (2) PaaS using Google Colab (Practical_10.py), (3) IaaS by exploring AWS EC2 (no instance launched).
+
+Files: Practical_10.py
+Result: Cloud concepts, service models and deployment models were studied and explored through Google Drive, Colab and AWS.

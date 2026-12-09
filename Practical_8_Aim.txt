@@ -1,0 +1,15 @@
+Name: Vanshika Dhingra | Roll No: 2610990624 | Course: Fundamentals of Computer Science (26CSE0107) | Chitkara University
+
+PRACTICAL 8
+Aim: To perform basic Linux command-line operations: directory navigation, file management, file viewing and obtaining help.
+
+Details:
+- Navigation: pwd, ls (-l, -a), cd (.., ~)
+- File management: touch, cp, mv, rm, mkdir, rmdir
+- Viewing: cat (-n), less, head, tail
+- Help: man, --help, whatis, help
+Note: The PDF also shows the Git push to GitHub (git remote add origin ...; git push -u origin main) under this practical; see Practical_9 for those commands.
+
+Files: Practical_8.sh
+How to run: bash Practical_8.sh
+Result: Basic command-line operations were executed successfully.

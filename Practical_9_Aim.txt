@@ -1,0 +1,14 @@
+Name: Vanshika Dhingra | Roll No: 2610990624 | Course: Fundamentals of Computer Science (26CSE0107) | Chitkara University
+
+PRACTICAL 9
+Aim: To create and manage a GitHub repository and synchronise local and remote repositories.
+
+Details:
+- Local repository: on the computer. Remote repository: hosted on GitHub.
+- Commands: git remote -v, git remote add origin <URL>, git push, git pull, git fetch, git clone <URL>.
+- Steps: create repo on GitHub -> copy HTTPS URL -> rename branch to main -> add remote -> verify -> push -> make changes and push -> fetch/pull.
+- Authentication uses a GitHub username and Personal Access Token (not the account password).
+
+Files: Practical_9.sh
+How to run: replace YOUR_REPOSITORY_URL, then run commands step by step.
+Result: A GitHub repository was created, linked to the local repo, and synchronised with push, pull, fetch and remote commands.

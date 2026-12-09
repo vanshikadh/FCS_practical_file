@@ -1,0 +1,15 @@
+Name: Vanshika Dhingra | Roll No: 2610990624 | Course: Fundamentals of Computer Science (26CSE0107) | Chitkara University
+
+PRACTICAL 6
+Aim: To study Linux memory management commands and memory allocation system calls.
+
+Details:
+- Commands: free (-h, -m, -g) and vmstat (-s, -d, interval/count e.g. 'vmstat 2 5').
+- malloc(): dynamically allocates memory, returns a pointer (NULL on failure); release with free().
+- sbrk(): changes the program break (data segment size). sbrk(0) returns the current break. It is a legacy interface and must not be mixed with malloc() for manual memory management.
+- Terms: PID, RSS (physical RAM used), VSZ (virtual size), %MEM, Swap.
+
+Files: Practical_6.c, Practical_6_commands.sh
+Compile: gcc Practical_6.c -o Practical_6
+Run:     ./Practical_6
+Result: Memory commands and dynamic allocation with malloc()/free() were studied and memory utilisation was analysed.

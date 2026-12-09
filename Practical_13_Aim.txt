@@ -1,0 +1,15 @@
+Name: Vanshika Dhingra | Roll No: 2610990624 | Course: Fundamentals of Computer Science (26CSE0107) | Chitkara University
+
+PRACTICAL 13
+Aim: To analyse computer system performance by monitoring CPU utilisation, memory usage, disk activity and running processes using top, htop, vmstat, iostat and free.
+
+Details:
+- top: real-time processes and resource usage.
+- htop: interactive, easy-to-read process viewer.
+- free (-h, -m): memory usage.
+- vmstat (2 5, -s): processes, memory, CPU and system activity.
+- iostat (-d, -x): CPU statistics and disk I/O (needs the sysstat package).
+
+Files: Practical_13.sh
+How to run: bash Practical_13.sh
+Result: CPU, memory, disk activity and processes were observed using the monitoring commands.

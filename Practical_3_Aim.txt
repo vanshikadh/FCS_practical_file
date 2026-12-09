@@ -1,0 +1,14 @@
+Name: Vanshika Dhingra | Roll No: 2610990624 | Course: Fundamentals of Computer Science (26CSE0107) | Chitkara University
+
+PRACTICAL 3
+Aim: To execute directory-oriented commands in Linux for creating, navigating, displaying and removing directories.
+
+Details:
+- cd [options] [dir]: .., ~, /, - (previous), -L (follow symlinks), -P (physical path)
+- pwd [-L | -P]: print working directory
+- mkdir [-p | -v | -m mode] name: create directories
+- rmdir [-p | -v] name: remove EMPTY directories only
+
+Files: Practical_3.sh
+How to run: bash Practical_3.sh
+Result: Directory-oriented commands were studied and executed successfully.

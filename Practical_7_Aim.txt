@@ -1,0 +1,13 @@
+Name: Vanshika Dhingra | Roll No: 2610990624 | Course: Fundamentals of Computer Science (26CSE0107) | Chitkara University
+
+PRACTICAL 7
+Aim: To understand version control and perform basic Git operations.
+
+Details:
+- Version control tracks changes to files over time, supports collaboration and restoring older versions.
+- Commands: git init, git status, git add, git commit -m, git log, git log --oneline, git show.
+- Steps: configure Git -> create directory -> git init -> create file -> stage -> commit -> view history -> change -> commit again.
+
+Files: Practical_7.sh
+How to run: edit name/email in the script, then: bash Practical_7.sh
+Result: A Git repository was created and init, staging, committing and history viewing were performed.

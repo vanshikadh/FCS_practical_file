@@ -1,0 +1,13 @@
+Name: Vanshika Dhingra | Roll No: 2610990624 | Course: Fundamentals of Computer Science (26CSE0107) | Chitkara University
+
+PRACTICAL 11
+Aim: To create and configure a cloud-based virtual machine and perform basic Linux operations.
+
+Details:
+- Launch an Amazon EC2 instance named FCS-Linux-VM (Amazon Linux, Free Tier eligible type, key pair, SSH allowed from your IP).
+- Connect via EC2 dashboard -> Connect -> EC2 Instance Connect (browser terminal).
+- Run basic commands: system info, directories, files, date/uptime/free/df.
+- Manage: Stop (keeps storage, some charges may continue) or Terminate (deletes instance - irreversible). Remember to stop/terminate to avoid charges.
+
+Files: Practical_11.sh
+Result: A cloud Linux VM was created, accessed remotely and basic Linux operations were performed.

@@ -1,0 +1,14 @@
+Name: Vanshika Dhingra | Roll No: 2610990624 | Course: Fundamentals of Computer Science (26CSE0107) | Chitkara University
+
+PRACTICAL 2
+Aim: To study and execute the basic commands of the Linux operating system.
+
+Details:
+- Navigation: ls (-l, -a, -la), cd (.., ~, /)
+- File manipulation: cp (-r), mv (move/rename), rm (-r, -i)
+- Viewing: cat (-n), less (Space = forward, b = backward, q = quit)
+- Locating/describing commands: whereis (-b, -m, -s) and whatis (short description from the manual database)
+
+Files: Practical_2.sh
+How to run: bash Practical_2.sh
+Result: Basic commands for navigation, file manipulation, viewing and locating commands were studied and executed.

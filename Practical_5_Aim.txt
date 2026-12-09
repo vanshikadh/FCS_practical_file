@@ -1,0 +1,15 @@
+Name: Vanshika Dhingra | Roll No: 2610990624 | Course: Fundamentals of Computer Science (26CSE0107) | Chitkara University
+
+PRACTICAL 5
+Aim: To create and manage processes using the fork(), exec() and wait() system calls.
+
+Details:
+- fork(): creates a child process; returns 0 to the child, the child's PID to the parent, -1 on failure.
+- exec() family (execlp used): replaces the current process image with a new program; PID stays the same.
+- wait(): parent waits for the child to terminate, collects its status and prevents zombie processes.
+- Lifecycle: Creation -> Execution -> Waiting -> Termination -> Completion.
+
+Files: Practical_5.c
+Compile: gcc Practical_5.c -o Practical_5
+Run:     ./Practical_5
+Result: Process creation, execution, synchronisation and termination were demonstrated using Linux system calls.

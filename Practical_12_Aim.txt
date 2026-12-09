@@ -1,0 +1,13 @@
+Name: Vanshika Dhingra | Roll No: 2610990624 | Course: Fundamentals of Computer Science (26CSE0107) | Chitkara University
+
+PRACTICAL 12
+Aim: To understand virtualization by creating and using a virtual machine.
+
+Details:
+- Virtualization runs multiple virtual computers on one physical machine using a hypervisor.
+- Terms: Host OS, Guest OS, Hypervisor, Virtual Disk.
+- Steps: install Oracle VirtualBox -> download Ubuntu ISO -> New VM (Ubuntu_VM) -> allocate RAM/CPU -> create virtual disk -> Start -> install Ubuntu -> log in.
+- Run basic commands inside the guest OS.
+
+Files: Practical_12.sh
+Result: A virtual machine was created with VirtualBox, Ubuntu was installed as guest OS and basic Linux operations were performed.

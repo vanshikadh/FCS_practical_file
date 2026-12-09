@@ -1,0 +1,16 @@
+Name: Vanshika Dhingra | Roll No: 2610990624 | Course: Fundamentals of Computer Science (26CSE0107) | Chitkara University
+
+PRACTICAL 1
+Aim: To install, configure and customise Linux (Ubuntu on WSL), understand the GCC compiler (compile and execute a C program), study file time stamping, and automate compilation/execution using a Makefile.
+
+Details:
+1. Installation: Ubuntu installed through WSL using 'wsl --install -d Ubuntu'. Verified with 'lsb_release -a' (Ubuntu 26.04 LTS).
+2. Configuration: system updated using 'sudo apt update' and 'sudo apt upgrade'; 'build-essential' installed (GCC, G++, Make).
+3. Customisation: alias creation (alias ll='ls -la'), prompt/terminal appearance changes.
+4. GCC: 'gcc --version', 'gcc file.c' (a.out), 'gcc file.c -o name'; stages = preprocessing, compilation, assembly, linking.
+5. Time stamping: atime (access), mtime (modification), ctime (change). 'stat' views them; 'touch -a -t' and 'touch -m -t' set them.
+6. Makefile: targets all, run, clean. Commands inside a Makefile must be indented with a TAB.
+
+Files: Practical_1.c, Makefile, Practical_1_commands.sh
+How to run: make && make run   (or: bash Practical_1_commands.sh)
+Result: Linux was set up, a C program was compiled and executed with GCC, timestamps were modified and verified, and compilation was automated using a Makefile.

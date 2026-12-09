@@ -1,0 +1,14 @@
+Name: Vanshika Dhingra | Roll No: 2610990624 | Course: Fundamentals of Computer Science (26CSE0107) | Chitkara University
+
+PRACTICAL 4
+Aim: To execute basic commands and user/system status commands in Linux.
+
+Details:
+- Basic commands: su, sudo, man, help, history
+- User status commands: who, whoami, id (-u, -g, -G)
+- System status commands: uname, uptime, free, tty, cal, date, hostname
+- Other: reboot (in WSL use PowerShell to restart the instance), clear
+
+Files: Practical_4.sh
+How to run: bash Practical_4.sh
+Result: Basic, user status and system status commands were studied with their common options.
